@@ -495,3 +495,6 @@ kbd { font: inherit; font-size: 11px; border: 1px solid var(--line2); padding: 0
 .hi .eye.blink { animation: blink .2s ease-in-out; }
 @keyframes blink { 45%, 55% { transform: scaleY(.08); } }
 .aka { font-size: 15px; }
+
+/* visually hidden, still read by screen readers */
+.sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
