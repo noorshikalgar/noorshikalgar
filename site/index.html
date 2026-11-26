@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noormohammed Shikalgar · Senior Software Engineer, UI</title>
+<meta name="description" content="Noor, a Senior Software Engineer on the UI team at Resilinc. Angular front ends, with a soft spot for Linux, DevOps and the history of the tools we use.">
+<meta name="author" content="Noormohammed Shikalgar">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="color-scheme" content="dark">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Noormohammed Shikalgar · Senior Software Engineer, UI">
+<meta property="og:description" content="Angular front ends, the servers under them, and the history behind it all.">
+<meta property="og:image" content="https://noorshikalgar.github.io/noorshikalgar/assets/og.png">
+<meta property="og:url" content="https://noorshikalgar.github.io/noorshikalgar/">
+<link rel="canonical" href="https://noorshikalgar.github.io/noorshikalgar/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Noormohammed Shikalgar","jobTitle":"Senior Software Engineer, UI","worksFor":{"@type":"Organization","name":"Resilinc"},"knowsAbout":["Angular","Node.js","Java","TypeScript","Linux","DevOps","CI/CD"],"sameAs":["https://github.com/noorshikalgar","https://www.linkedin.com/in/noormohammed-shikalgar-42bb68105/","https://twitter.com/Noormohammed_Sh"]}
+</script>
+<script src="assets/js/content.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+
+<header class="nav" id="nav">
+  <div class="nav-in wrap">
+    <a class="logo" href="#top" aria-label="Back to top"><i>NS</i><span data-text="handle">noor.shikalgar</span></a>
+    <nav aria-label="Sections">
+      <ul class="links" id="links">
+        <li><a href="#knowledge" data-k="01">skills</a></li>
+        <li><a href="#projects" data-k="02">projects</a></li>
+        <li><a href="#now" data-k="03">now</a></li>
+        <li><a href="#experience" data-k="04">experience</a></li>
+        <li><a href="#contact" data-k="05">contact</a></li>
+      </ul>
+    </nav>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="links"><span>menu</span><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero wrap" id="top">
+    <p class="eyebrow" id="role"></p>
+    <h1 class="hi"><span class="l1"><span>Hi, I'm</span></span><span class="l2"><span><span id="first"></span><b>.</b></span></span></h1>
+    <p class="aka">You can call me <b id="nick"></b>.</p>
+
+    <p class="lead" id="lead"></p>
+    <div class="more" id="more"></div>
+
+    <div class="hero-bar" aria-label="Status and links">
+      <p class="hb-status"><span class="dot" id="st-dot"></span><b id="st-label"></b><span class="hb-note" id="st-note"></span></p>
+      <p class="hb-where"><span id="loc"></span><span class="sep">·</span><b id="clock">--:--</b> <span id="tz"></span></p>
+      <ul class="hb-links" id="hero-links"></ul>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="sec wrap" id="knowledge" aria-labelledby="kn-h">
+    <header class="sh" data-reveal>
+      <span class="sn">01</span>
+      <h2 id="kn-h">What I <span>work with.</span></h2>
+      <p>Grouped by area, with how often I use each one. Every tool has an origin story: tap its year, or open the timeline.</p>
+    </header>
+    <div class="kn-ctl" data-reveal>
+      <div class="tabs" role="tablist" aria-label="View">
+        <button role="tab" id="tab-area" aria-controls="view-area" aria-selected="true">By area</button>
+        <button role="tab" id="tab-time" aria-controls="view-time" aria-selected="false" tabindex="-1">Timeline</button>
+      </div>
+      <p class="legend"><span><i class="lv lv4"></i>daily</span><span><i class="lv lv3"></i>solid</span><span><i class="lv lv2"></i>working</span><span><i class="lv lv1"></i>learning</span></p>
+    </div>
+
+    <div class="view" id="view-area" role="tabpanel" aria-labelledby="tab-area">
+      <div class="groups" id="groups"></div>
+    </div>
+
+    <div class="view lineage" id="view-time" role="tabpanel" aria-labelledby="tab-time" hidden>
+      <div class="lin-head">
+        <h3 id="lin-h">When each tool was born</h3>
+        <span class="lin-range" id="lin-range"></span>
+      </div>
+      <p class="lin-tip" id="lin-tip" aria-live="polite"><b>From UNIX in 1969 to today.</b> The brass bar is my own time in the industry. <span class="lin-hint-h">Hover a point to read its story.</span><span class="lin-hint-v">Tap a year to read its story.</span></p>
+      <div class="lin-h" id="lin-h-track" aria-hidden="true"></div>
+      <ol class="lin-v" id="lin-v"></ol>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="sec wrap" id="projects" aria-labelledby="pr-h">
+    <header class="sh" data-reveal>
+      <span class="sn">02</span>
+      <h2 id="pr-h">Things I <span>built.</span></h2>
+      <p>Open source, all of it. Stars and last-push dates come straight from GitHub.</p>
+    </header>
+    <div class="pj" id="pj"></div>
+  </section>
+
+  <!-- NOW -->
+  <section class="sec wrap" id="now" aria-labelledby="now-h">
+    <header class="sh" data-reveal>
+      <span class="sn">03</span>
+      <h2 id="now-h">Right <span>now.</span></h2>
+      <p>What has my attention this month. <a href="https://nownownow.com/about" target="_blank" rel="noopener">What's a now page?</a></p>
+    </header>
+    <ul class="nw" id="nw"></ul>
+    <p class="stamp" id="nw-upd" data-reveal></p>
+    <div class="off" data-reveal>
+      <h3 class="sub">Off the clock</h3>
+      <ul class="off-l" id="off"></ul>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="sec wrap" id="experience" aria-labelledby="ex-h">
+    <header class="sh" data-reveal>
+      <span class="sn">04</span>
+      <h2 id="ex-h">Experience, <span>so far.</span></h2>
+      <p>Where I've worked and what I left behind.</p>
+    </header>
+    <ol class="xp" id="xp"></ol>
+    <div class="edu" data-reveal>
+      <h3 class="sub">Education</h3>
+      <ol class="edu-l" id="edu"></ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec wrap contact" id="contact" aria-labelledby="ct-h">
+    <header class="sh" data-reveal>
+      <span class="sn">05</span>
+      <p class="ct-badge"><span class="dot" id="ct-dot"></span><span id="ct-label"></span></p>
+    </header>
+    <h2 class="big" id="ct-h" data-reveal></h2>
+    <p class="ct-body" id="ct-body" data-reveal></p>
+    <ul class="ct-links" id="ct-links"></ul>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <div class="f-row">
+    <span>© <span id="yr"></span> <span id="f-name"></span></span>
+    <span>Built by hand. No framework. Works offline.</span>
+    <span class="f-act">
+      <button id="install" hidden>install app</button>
+      <button id="keys-btn" aria-haspopup="dialog">shortcuts <kbd>?</kbd></button>
+      <a href="#top">top ↑</a>
+    </span>
+  </div>
+</footer>
+
+<dialog class="keys" id="keys" aria-labelledby="keys-h">
+  <h2 id="keys-h">Keyboard</h2>
+  <dl>
+    <div><dt><kbd>1</kbd>–<kbd>5</kbd></dt><dd>Jump to a section</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Back to top</dd></div>
+    <div><dt><kbd>?</kbd></dt><dd>This panel</dd></div>
+    <div><dt><kbd>esc</kbd></dt><dd>Close</dd></div>
+  </dl>
+  <form method="dialog"><button>close</button></form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p class="wrap" style="padding:24px 0">This page needs JavaScript to show its content. Find me on <a href="https://github.com/noorshikalgar">GitHub</a>.</p></noscript>
+</body>
+</html>

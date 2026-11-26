@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Hi, I'm Noormohammed.</title>
+  <desc id="d">Senior Software Engineer, UI. Angular front ends, Linux, DevOps, and where it all came from.</desc>
+  <defs>
+    <style>
+      .m { font-family: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .hi { font-weight: 800; font-size: 104px; fill: #5d5b56; }
+      .nm { font-weight: 800; font-size: 132px; fill: #ecebe7; }
+      .eb { font-size: 17px; fill: #8d8b85; letter-spacing: 3.5px; }
+      .tg { font-size: 18px; fill: #8d8b85; }
+      .tg tspan { fill: #c9a66b; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="420" fill="#0c0c0c"/>
+  <rect x=".5" y=".5" width="1279" height="419" fill="none" stroke="#222"/>
+
+  <!-- eyebrow -->
+  <line x1="64" y1="70" x2="104" y2="70" stroke="#c9a66b" stroke-width="2"/>
+  <text class="m eb" x="120" y="76">SENIOR SOFTWARE ENGINEER · UI · ANGULAR</text>
+
+  <!-- "Hi, I'm": one fixed cell per character so every font lines up -->
+  <text class="m hi" text-anchor="middle" y="196"
+        x="93.3 152 210.7 269.4 328.1 386.8 445.5">Hi, I'm</text>
+
+  <!-- "N", the two eyes, then "rmohammed." on 74.4px cells starting at x=64 -->
+  <text class="m nm" text-anchor="middle" y="340" x="101.2">N</text>
+  <text class="m nm" text-anchor="middle" y="340"
+        x="324.4 398.8 473.2 547.6 622 696.4 770.8 845.2 919.6">rmohammed</text>
+  <text class="m nm" text-anchor="middle" y="340" x="994" fill="#c9a66b" style="fill:#c9a66b">.</text>
+
+  <!-- eye 1 -->
+  <g transform="translate(175.6 304)">
+    <g>
+      <animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite"
+        values="1 1; 1 1; 1 .08; 1 1; 1 1; 1 .08; 1 1; 1 .08; 1 1; 1 1"
+        keyTimes="0; .38; .40; .42; .74; .76; .78; .80; .82; 1"/>
+      <ellipse rx="25" ry="28" fill="none" stroke="#ecebe7" stroke-width="15"/>
+      <circle r="8" fill="#c9a66b">
+        <animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite"
+          values="0 0; 0 0; 7 0; 7 0; -7 3; -7 3; 0 9; 0 9; 0 0"
+          keyTimes="0; .15; .22; .40; .47; .62; .69; .90; 1"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- eye 2 -->
+  <g transform="translate(250 304)">
+    <g>
+      <animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite"
+        values="1 1; 1 1; 1 .08; 1 1; 1 1; 1 .08; 1 1; 1 .08; 1 1; 1 1"
+        keyTimes="0; .38; .40; .42; .74; .76; .78; .80; .82; 1"/>
+      <ellipse rx="25" ry="28" fill="none" stroke="#ecebe7" stroke-width="15"/>
+      <circle r="8" fill="#c9a66b">
+        <animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite"
+          values="0 0; 0 0; 7 0; 7 0; -7 3; -7 3; 0 9; 0 9; 0 0"
+          keyTimes="0; .15; .22; .40; .47; .62; .69; .90; 1"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- tagline -->
+  <text class="m tg" x="64" y="388">Angular front ends <tspan>·</tspan> Linux <tspan>·</tspan> DevOps <tspan>·</tspan> and where it all came from</text>
+</svg>
