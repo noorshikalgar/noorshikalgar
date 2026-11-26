@@ -41,6 +41,7 @@
   $("#role").textContent = S.role;
   // The "oo" in the name become a pair of eyes (see the eyes block further down).
   const firstName = S.first || S.short;
+  $("#hi-text").textContent = `Hi, I'm ${firstName}.`; // what screen readers and search engines read
   const oo = firstName.toLowerCase().indexOf("oo");
   const eye = (c) => `<span class="eye">${esc(c)}<span class="bl"></span><i class="pupil" aria-hidden="true"></i></span>`;
   $("#first").innerHTML = oo < 0 ? esc(firstName)
